@@ -1,1 +1,1 @@
-export const API_URL = 'fleetcare-backend-production.up.railway.app/api';
+export const API_URL = 'https://fleetcare-backend-production.up.railway.app/api';
